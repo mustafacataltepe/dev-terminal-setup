@@ -88,6 +88,7 @@ ln -sf "$REPO_DIR/zsh/.zshrc" "$HOME/.zshrc"
 ln -sf "$REPO_DIR/zsh/.p10k.zsh" "$HOME/.p10k.zsh"
 ln -sf "$REPO_DIR/tmux/.tmux.conf" "$HOME/.tmux.conf"
 ln -sf "$REPO_DIR/kitty/kitty.conf" "$HOME/.config/kitty/kitty.conf"
+ln -sf "$REPO_DIR/kitty/toggle-size.sh" "$HOME/.config/kitty/toggle-size.sh"
 ln -sf "$REPO_DIR/devilspie2/dropdown.lua" "$HOME/.config/devilspie2/dropdown.lua"
 
 echo "✅ Installation complete."

@@ -175,6 +175,7 @@ Ctrl+a then Shift+I
 ### 12. Validate setup
 
 * F12 opens and hides the dropdown terminal
+* F11 (inside the dropdown) toggles between 40% height and full screen
 * tmux starts automatically inside Kitty
 * `Ctrl+R` opens fuzzy history search
 * `z <dir>` navigates to a directory
@@ -183,6 +184,19 @@ Ctrl+a then Shift+I
 ---
 
 # PART 2 — Usage, Shortcuts & Capabilities
+
+---
+
+## Dropdown Shortcuts
+
+| Action                          | Shortcut |
+| ------------------------------- | -------- |
+| Show / hide dropdown            | `F12`    |
+| Toggle full screen ↔ 40% height | `F11`    |
+
+> F11 is handled by kitty (`kitty/toggle-size.sh`), so it is not passed to programs running inside the terminal.
+> Full screen stops at the panel: an undecorated window covering the whole screen is treated as fullscreen by Cinnamon and can no longer be resized.
+> The next F12 show always resets the dropdown to 40%.
 
 ---
 
